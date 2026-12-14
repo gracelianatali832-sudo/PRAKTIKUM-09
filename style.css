@@ -1,0 +1,264 @@
+
+/* =========================================
+   1. RESET DAN DASAR
+========================================= */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f7fb;
+    color: #243247;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: #2563eb;
+}
+
+/* =========================================
+   2. NAVBAR
+========================================= */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #1e3a5f;
+    padding: 16px 40px;
+    color: white;
+}
+
+.brand {
+    font-size: 22px;
+    font-weight: bold;
+    color: white;
+}
+
+.menu {
+    display: flex;
+    gap: 22px;
+}
+
+.menu a {
+    color: white;
+    font-weight: 500;
+}
+
+.menu a:hover {
+    color: #93c5fd;
+}
+
+/* =========================================
+   3. LAYOUT HALAMAN
+========================================= */
+.halaman {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 24px;
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+/* =========================================
+   4. KONTEN UTAMA
+========================================= */
+.konten {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.konten h1 {
+    color: #1e3a5f;
+}
+
+.ringkas {
+    color: #64748b;
+    font-size: 14px;
+}
+
+/* =========================================
+   5. TABEL DATA
+========================================= */
+.tabel-data {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: white;
+}
+
+.tabel-data caption {
+    font-weight: bold;
+    padding: 12px;
+    color: #1e3a5f;
+}
+
+.tabel-data th {
+    background: #1e3a5f;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+.tabel-data td {
+    padding: 12px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.tabel-data tr:hover {
+    background: #f1f5f9;
+}
+
+/* =========================================
+   6. SIDEBAR
+========================================= */
+.sidebar {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.sidebar h2 {
+    color: #1e3a5f;
+    font-size: 20px;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 8px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar li {
+    padding: 8px 0;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.sidebar li a:hover {
+    color: #1d4ed8;
+}
+
+/* =========================================
+   7. FORM
+========================================= */
+.form-buku p {
+    margin-bottom: 15px;
+}
+
+.form-buku label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.form-buku input,
+.form-buku select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.form-buku input:focus,
+.form-buku select:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+/* =========================================
+   8. BUTTON
+========================================= */
+button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+/* =========================================
+   9. FOOTER
+========================================= */
+.kaki {
+    background: #1e3a5f;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+.kaki p {
+    margin: 5px;
+}
+
+/* =========================================
+   10. JUDUL HALAMAN DAN KOTAK PESAN
+========================================= */
+.konten h1 {
+    margin: 0 0 6px;
+    font-size: 24px;
+}
+
+.konten .pesan-error,
+.konten .pesan-sukses {
+    margin: 14px 0 18px;
+}
+
+.tabel-data td:last-child,
+.tabel-data th:last-child {
+    white-space: nowrap;
+}
+
+/* =========================================
+   11. JARAK BLOK DI DALAM SIDEBAR
+========================================= */
+.sidebar form + h2,
+.sidebar ul + h2 {
+    margin-top: 26px;
+}
+
+.sidebar .form-buku button {
+    width: 100%;
+}
+
+/* =========================================
+   12. RESPONSIVE
+========================================= */
+@media (max-width: 768px) {
+    .halaman {
+        grid-template-columns: 1fr;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 12px;
+        padding: 16px;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .konten {
+        overflow-x: auto;
+    }
+
+    .tabel-data {
+        min-width: 600px;
+    }
+}
